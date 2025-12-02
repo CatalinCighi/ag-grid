@@ -34,7 +34,7 @@
   },
   "homepage": "https://www.ag-grid.com/react-grid/",
   "devDependencies": {
-    "@babel/runtime": "^7.16.3",
+    "@babel/runtime": "^7.26.10",
     "prop-types": "^15.6.2",
     "@ag-grid-community/client-side-row-model": "31.2.0",
     "@ag-grid-community/core": "31.2.0",
